@@ -35,5 +35,8 @@
     "preview": "astro preview",
     "lint": "eslint src",
     "check": "tsc --noEmit && npm run lint && npm run build"
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
   }
 }
